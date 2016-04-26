@@ -18,7 +18,7 @@ For now, these are the minimal first steps:
 
 2. Run `npm install` to have this new dependency installed.
 
-3. Use a semantic-react component by importing it using ES6 style
+3. Use a semantic-react component by importing it using ES6 style:
 ```javascript
 import { Segment } from 'semantic-react';
 ```
